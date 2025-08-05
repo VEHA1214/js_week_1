@@ -1,0 +1,26 @@
+// Demo EX-4: C to JavaScript Conversion - Structs to Objects
+// Original C Code:
+/*
+#include <stdio.h>
+
+struct Student {
+    char name[20];
+    int age;
+};
+
+int main() {
+    struct Student s1 = {"Visal", 18};
+    printf("Name: %s\n", s1.name);
+    printf("Age: %d\n", s1.age);
+    return 0;
+}
+*/
+
+// JavaScript Implementation:
+
+let student = {
+  name: "Veha",
+  age: 19
+}
+
+cosole.log(student)
